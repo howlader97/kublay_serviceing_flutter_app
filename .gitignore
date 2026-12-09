@@ -47,5 +47,4 @@ app.*.map.json
 .fvm/
 
 
-config.bat
-node_modules
+
